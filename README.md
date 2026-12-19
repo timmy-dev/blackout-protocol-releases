@@ -10,11 +10,13 @@
 
 ![An operator watches the rain fall over Afterhours](afterhours.jpg)
 
-## Operation Arsenal
+## Operation 01 · Afterdark
+
+**v0.14.0 · Arsenal update**
 
 Host a private match with friends on Windows or enter **The Black Archive** for the solo campaign. In practice, choose your map, set the bot difficulty and take a new loadout into the field.
 
-![Operation Arsenal with a live operator and the private match controls](play.png)
+![The Arsenal update with a live operator and the private match controls](play.png)
 
 ### Five kits. Twelve weapons.
 
