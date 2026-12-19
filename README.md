@@ -4,7 +4,7 @@
 
 **A first-person horror shooter from Deadbyte Interactive**
 
-[Install with Deadbyte Launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe) &nbsp; · &nbsp; [Latest release](../../releases/latest)
+[Install with Deadbyte Launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe) &nbsp; · &nbsp; [Latest release](https://github.com/timmy-dev/blackout-protocol-releases/releases/latest)
 
 </div>
 
