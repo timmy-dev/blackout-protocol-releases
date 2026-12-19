@@ -1,13 +1,31 @@
+<div align="center">
+
 # BLACKOUT PROTOCOL
 
-An original Windows FPS by **Deadbyte Interactive**.
+**A first-person horror shooter from Deadbyte Interactive**
 
-[Download Deadbyte Interactive Launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe)
+[Install with Deadbyte Launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe) &nbsp; · &nbsp; [Latest release](../../releases/latest)
 
-Run the unsigned Windows x64 installer and choose **Yes** when offered BLACKOUT PROTOCOL. Open **Library** and select **Play**. If you used an older standalone installer, switch to the launcher to get current builds. The manifest and payloads under Releases are managed by the launcher.
+</div>
 
-## Windows preview 0.12.0
+![An operator watches the rain fall over Afterhours](afterhours.jpg)
 
-Play the campaign or practice against bots. Visit the Armory to equip Glacier, Afterburn and Aurum as you reach ranks 8, 10 and 12. The new Play screen replaces LAN hosting with private Epic match controls. Those controls require separate developer configuration. Standard installs do not include online access or public matchmaking.
+## Every shot leaves an echo.
 
-Use Library to check files, repair the game or uninstall it. You can also remove a managed game in Windows Installed Apps. Remove the game before uninstalling the launcher.
+Enter **The Black Archive** for the solo campaign. In practice, choose your map, set the bot difficulty and take a new loadout into the field.
+
+![The Play menu with Afterhours selected](play.jpg)
+
+### In the Armory
+
+Reach rank **8** for Glacier, **10** for Afterburn and **12** for Aurum. Equip your unlocked finishes in **Armory / Loadout**.
+
+### Start playing
+
+[Download the Windows launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe) and choose **Yes** when setup offers BLACKOUT PROTOCOL. Open **Library** and select **Play**.
+
+The public preview includes campaign and bot practice. Private Epic matches require a separate test configuration. Online play is unavailable on a standard install.
+
+---
+
+<sub>© 2026 Deadbyte Interactive &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Unsigned preview</sub>
