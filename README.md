@@ -10,50 +10,34 @@
 
 ![An operator watches the rain fall over Afterhours](afterhours.jpg)
 
-## Operation 01 · Afterdark
+## Operation 01 — AFTERDARK
 
-**v0.14.0 · Arsenal update**
+**NIGHTFALL** brings the fight to Terminal, Lockdown and Highrise. Progress through twelve weapons in Gun Game, hold site A in Search & Destroy, survive Infected, win three rounds of Gunfight or defend your squad against five waves of Zombies.
 
-Host a private match with friends on Windows or enter **The Black Archive** for the solo campaign. In practice, choose your map, set the bot difficulty and take a new loadout into the field.
+![Nightfall deployment menu](play.png)
 
-![The Arsenal update with a live operator and the private match controls](play.png)
+## Play together
 
-### Five kits. Twelve weapons.
+Install the same version through the launcher. Choose **Browse → Host Public Match** to appear in search, or **Host Private Match** to play by invitation. Share the full invite privately. Friends choose **Join with Code** and ready up. The host starts the match and must stay connected.
 
-Open **Armory / Loadout** and choose a kit. Drag the weapon to turn it, use the mouse wheel to zoom, then try it at 7, 15 and 25 metres in **Firing Range**. Range drills award no XP.
+**Quick Play** looks for an open player-hosted lobby. If none match, host one and invite someone. Hosting still needs a second player. No server rental or developer setup is required.
 
-![Gunsmith showing a VX-9 with the Glacier finish](gunsmith.png)
+## Field controls
 
-Choose **Inspect Operative** to equip Wraith, Reaper, Viper, Frost or Phantom. Pick your uniform on the Play screen.
-
-### Earn your finish
-
-| Finish | Goal per weapon |
+| Action | Default |
 | --- | --- |
-| Carbon Fiber · Arctic Ops · Bloodline | 25 · 50 · 100 kills |
-| Toxic | 25 headshots |
-| Obsidian | 250 kills |
-| Gold | 250 kills and 25 headshots |
-| Diamond | Gold on every weapon in its class |
-| Blackout | Gold on all twelve weapons |
+| Melee | V |
+| Smoke or flash | H |
+| Chat | Enter |
+| Push to talk | T, enable in Settings |
+| Inspect | I |
+| Lean | Q / E |
+| Skip replay | Space |
 
-Complete matches to save progress on this PC. Hold **Q** or **E** to lean.
+![Controller diagram and HUD preview](settings.png)
 
-### Start playing
+Adjust your HUD, gamepad and audio in Settings. Progress and free rewards are stored on this PC.
 
-[Download the Windows launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe) and choose **Yes** when setup offers BLACKOUT PROTOCOL. Open **Library** and select **Play**.
+[Launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher) · [Report a game issue](https://github.com/timmy-dev/blackout-protocol-releases/issues)
 
-### Play with friends
-
-1. Update to **v0.14.0** in the launcher. Both PCs need the same game version.
-2. Choose **Free for All** or **Team Deathmatch**, select **Host Private Match** and copy the invite.
-3. Send it privately. Your friend selects **Join with Code → Paste Invite → Connect**.
-4. Once everyone is ready, the host selects **Start Match**. Keep the host in the game.
-
-Epic device sign-in runs automatically. If you have trouble signing in, open **Join with Code → Test Epic Connection**. Public matchmaking is not included.
-
-Press **I** during a match to inspect your weapon. Aim or fire to interrupt inspection.
-
----
-
-<sub>© 2026 Deadbyte Interactive &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Unsigned preview</sub>
+Windows x64 · Unsigned preview · Deadbyte Interactive
