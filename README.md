@@ -10,11 +10,11 @@
 
 ![An operator watches the rain fall over Afterhours](afterhours.jpg)
 
-## Every shot leaves an echo.
+## Operation Afterdark
 
-Enter **The Black Archive** for the solo campaign. In practice, choose your map, set the bot difficulty and take a new loadout into the field.
+Host a private match with friends on Windows or enter **The Black Archive** for the solo campaign. In practice, choose your map, set the bot difficulty and take a new loadout into the field.
 
-![The Play menu with Afterhours selected](play.jpg)
+![Operation Afterdark with a live operator and the private match controls](play.png)
 
 ### In the Armory
 
@@ -24,7 +24,16 @@ Reach rank **8** for Glacier, **10** for Afterburn and **12** for Aurum. Equip y
 
 [Download the Windows launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe) and choose **Yes** when setup offers BLACKOUT PROTOCOL. Open **Library** and select **Play**.
 
-The public preview includes campaign and bot practice. Private Epic matches require a separate test configuration. Online play is unavailable on a standard install.
+### Play with friends
+
+1. Update to **v0.13.0** in the launcher. Both PCs need the same game version.
+2. Choose **Free for All** or **Team Deathmatch**, select **Host Private Match** and copy the invite.
+3. Send it privately. Your friend selects **Join with Code → Paste Invite → Connect**.
+4. Once everyone is ready, the host selects **Start Match**. Keep the host in the game.
+
+Epic device sign-in runs automatically. If you have trouble signing in, open **Join with Code → Test Epic Connection**. Public matchmaking is not included.
+
+Press **I** during a match to inspect your weapon. Aim or fire to interrupt inspection.
 
 ---
 
