@@ -1,0 +1,78 @@
+name: Publish BLACKOUT PROTOCOL 0.12.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/blackout-0120.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      GH_REPO: timmy-dev/blackout-protocol-releases
+    steps:
+      - name: Verify and extract bundled game data without running the installer
+        run: |
+          curl -fL --retry 3 'https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/download/v0.2.0/DeadbyteInteractiveLauncher-Setup.exe' -o setup.exe
+          python3 - <<'PY'
+          import hashlib, json, pathlib, struct, zlib
+          data = pathlib.Path("setup.exe").read_bytes()
+          sha = lambda b: hashlib.sha256(b).hexdigest()
+          assert sha(data) == "9501dd2dfe860e9d2699505d9ab94a0f87878e930cb74c3880f1dcf85fb72835"
+          cookie = data.rindex(bytes.fromhex("4d45490c0b0a0b0e"))
+          size, off, length = struct.unpack_from("!III", data, cookie+8)
+          start = cookie+88-size
+          i = start+off
+          end = i+length
+          out = pathlib.Path("assets")
+          out.mkdir(exist_ok=True)
+          while i < end:
+              step, pos, n, raw, compressed, kind = struct.unpack_from("!IIIIBc", data, i)
+              assert step >= 18
+              name = data[i+18:i+step].rstrip(b"\0").decode().replace(chr(92),"/")
+              i += step
+              if not name.startswith("bundle/") or not name.endswith((".bin","manifest.json")): continue
+              payload = data[start+pos:start+pos+n]
+              if compressed: payload = zlib.decompress(payload)
+              assert len(payload) == raw
+              (out/pathlib.Path(name).name).write_bytes(payload)
+          manifest = (out/"deadbyte-manifest.json").read_bytes()
+          assert sha(manifest) == "5d9de2742f5d1adab88b07f0817f186386ffb85f006054bbe4cb80ff23843e48"
+          m = json.loads(manifest)
+          assert m["version"]=="0.12.0" and len(m["files"])==9
+          for entry in m["files"]:
+              p = out/entry["asset"]
+              assert p.stat().st_size == entry["size"] and sha(p.read_bytes()) == entry["sha256"]
+          assert len(list(out.iterdir()))==10
+          print("Verified all 10 release assets")
+          PY
+      - name: Publish and verify the Windows preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cat > notes.md <<'END'
+          [Install with Deadbyte Interactive Launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe)
+
+          Choose Yes to install the game, then open Library and select Play. Switch from older standalone builds to the launcher. The files below are for the updater.
+
+          - Redesigned Play screen, campaign and bot practice
+          - Glacier, Afterburn and Aurum finishes at ranks 8, 10 and 12
+          - Improved shadows and reflections on higher graphics presets
+
+          LAN hosting has been removed. Private Epic matches require separate developer configuration and are unavailable on standard installs. Public matchmaking is not included. This Windows x64 build is unsigned.
+          END
+          gh release create v0.12.0 assets/* --target "$GITHUB_SHA" --title 'BLACKOUT PROTOCOL v0.12.0 — Windows Preview' --notes-file notes.md --latest
+          gh api "repos/$GH_REPO/releases/latest" > latest.json
+          python3 - <<'PY'
+          import json, pathlib, hashlib
+          release=json.load(open("latest.json"))
+          assert release["tag_name"]=="v0.12.0"
+          assert {a["name"]:a["digest"] for a in release["assets"]} == {p.name:"sha256:"+hashlib.sha256(p.read_bytes()).hexdigest() for p in pathlib.Path("assets").iterdir()}
+          print("Verified every GitHub digest")
+          PY
+          gh release delete v0.10.0 --yes
+          gh release delete v0.10.1 --yes
+          gh release list
