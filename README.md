@@ -12,13 +12,15 @@
 
 ## Operation 01 — AFTERDARK
 
-**PHANTOM** brings four new maps. Take cover beneath Downtown’s elevated railway, flank through Compound, clear the container lanes in Shipyard or enter the hospital in Outbreak.
+**REBIRTH** brings a new operator rig, redesigned gloves and first-person reloads, with movement that blends from a sprint to a crouch or crawl. Try a uniform finish under **Operators** and rotate the preview to see your gear.
 
-In Zombies, decide when to extract. Every fifth wave brings a boss. Spend salvage on upgrades and revive fallen teammates before the next rush.
+![Choose an operator and a map](home17.jpg)
 
-![A street beneath the elevated tracks in Downtown](downtown.png)
+## Back on the streets
 
-![PHANTOM deployment menu](play.png)
+Look for the elevated rail line in Downtown, the pool lights at Compound and the loading gantries in Shipyard. The Cinematic preset adds detail for high-end systems. Adjust weapon field of view separately from your view of the world.
+
+![Looking down the main street in Downtown](play17.jpg)
 
 ## Play together
 
@@ -43,9 +45,9 @@ Install the same version through the launcher. Choose **Browse → Host Public M
 | Lean | Q / E |
 | Skip replay | Space |
 
-![Controller diagram and HUD preview](settings.png)
+![Controller diagram and HUD preview](pad17.jpg)
 
-Adjust your HUD, gamepad and audio in Settings. Progress and free rewards are stored on this PC.
+Use the shoulder buttons to switch tabs and B or Escape to go back. Adjust your HUD, gamepad and audio in Settings. Progress and free rewards are stored on this PC.
 
 [Launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher) · [Report a game issue](https://github.com/timmy-dev/blackout-protocol-releases/issues)
 
