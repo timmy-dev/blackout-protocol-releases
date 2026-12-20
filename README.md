@@ -12,9 +12,13 @@
 
 ## Operation 01 — AFTERDARK
 
-**NIGHTFALL** brings the fight to Terminal, Lockdown and Highrise. Progress through twelve weapons in Gun Game, hold site A in Search & Destroy, survive Infected, win three rounds of Gunfight or defend your squad against five waves of Zombies.
+**PHANTOM** brings four new maps. Take cover beneath Downtown’s elevated railway, flank through Compound, clear the container lanes in Shipyard or enter the hospital in Outbreak.
 
-![Nightfall deployment menu](play.png)
+In Zombies, decide when to extract. Every fifth wave brings a boss. Spend salvage on upgrades and revive fallen teammates before the next rush.
+
+![A street beneath the elevated tracks in Downtown](downtown.png)
+
+![PHANTOM deployment menu](play.png)
 
 ## Play together
 
@@ -26,6 +30,11 @@ Install the same version through the launcher. Choose **Browse → Host Public M
 
 | Action | Default |
 | --- | --- |
+| Prone | Hold Z |
+| Dive | X while sprinting |
+| Brace | B while aiming near cover |
+| Streaks | 3 / 4 / 5 |
+| Capture screenshot | F12 |
 | Melee | V |
 | Smoke or flash | H |
 | Chat | Enter |
