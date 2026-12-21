@@ -6,13 +6,15 @@
 
 [Install with Deadbyte Launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe) &nbsp; · &nbsp; [Latest release](https://github.com/timmy-dev/blackout-protocol-releases/releases/latest)
 
+[Deadbyte Interactive](https://deadbyte-interactive.arminiusford320.chatgpt.site/) &nbsp; · &nbsp; [Game and map gallery](https://deadbyte-interactive.arminiusford320.chatgpt.site/games/blackout-protocol/) &nbsp; · &nbsp; [Player support](https://deadbyte-interactive.arminiusford320.chatgpt.site/#support) &nbsp; · &nbsp; [Privacy policy](https://deadbyte-interactive.arminiusford320.chatgpt.site/privacy/)
+
 </div>
 
 ![An operator watches the rain fall over Afterhours](afterhours.jpg)
 
-## Operation 01 — AFTERDARK
+## Blackout Protocol
 
-**REBIRTH** brings a new operator rig, redesigned gloves and first-person reloads, with movement that blends from a sprint to a crouch or crawl. Try a uniform finish under **Operators** and rotate the preview to see your gear.
+Track a missing convoy in the **Night Ledger** campaign or take the fight online. Explore the [arena gallery](https://deadbyte-interactive.arminiusford320.chatgpt.site/#arenas) and check the [latest release notes](https://github.com/timmy-dev/blackout-protocol-releases/releases/latest) for changes.
 
 ![Choose an operator and a map](home17.jpg)
 
