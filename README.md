@@ -6,7 +6,7 @@
 
 [Install with Deadbyte Launcher](https://github.com/timmy-dev/deadbyte-interactive-launcher/releases/latest/download/DeadbyteInteractiveLauncher-Setup.exe) &nbsp; · &nbsp; [Latest release](https://github.com/timmy-dev/blackout-protocol-releases/releases/latest)
 
-[Deadbyte Interactive](https://deadbyteinteractive.com/) &nbsp; · &nbsp; [Game and map gallery](https://deadbyteinteractive.com/games/blackout-protocol/) &nbsp; · &nbsp; [Help center](https://deadbyteinteractive.com/#support) &nbsp; · &nbsp; [Privacy policy](https://deadbyteinteractive.com/privacy/)
+[Deadbyte Interactive](https://deadbyteinteractive.com/) &nbsp; · &nbsp; [YouTube](https://www.youtube.com/@DeadbyteInteractiveStudio) &nbsp; · &nbsp; [Game and map gallery](https://deadbyteinteractive.com/games/blackout-protocol/) &nbsp; · &nbsp; [Help center](https://deadbyteinteractive.com/#support) &nbsp; · &nbsp; [Privacy policy](https://deadbyteinteractive.com/privacy/)
 
 </div>
 
